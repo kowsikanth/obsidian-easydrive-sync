@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyDrive Sync — Cross-Platform Google Drive Sync for Obsidian</title>
+  <meta
+    name="description"
+    content="Fast, conflict-safe, direct device-to-Google-Drive sync plugin for Obsidian across macOS, iOS, iPadOS, and Android."
+  />
+  <link rel="stylesheet" href="./site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">EasyDrive Sync</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Obsidian Plugin · macOS · iOS · iPadOS · Android</span>
+      <h1>Fast, Private Google Drive Sync for Obsidian</h1>
+      <p class="lead">
+        EasyDrive Sync connects your Obsidian vault directly to your own Google Drive
+        using OAuth 2.0 with PKCE — with no third-party relay servers, fast delta
+        syncing, and built-in conflict protection.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy.html">Read Privacy Policy</a>
+        <a class="btn" href="./terms.html">Terms of Service</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading">Key Features</h2>
+      <div class="feature-grid">
+        <article class="card">
+          <h3>Direct Device-to-Drive Sync</h3>
+          <p>
+            Your notes, PDFs, images, and attachments transfer directly over HTTPS
+            between Obsidian on your device and Google Drive. No intermediary server
+            ever sees or stores your vault.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Fast Delta Sync</h3>
+          <p>
+            Uses the Google Drive API v3 <code>changes.list</code> endpoint, batched
+            folder queries, and a lightweight local sync index to save battery and
+            bandwidth across desktop and mobile.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Smart 3-Way Merge &amp; Safety Guard</h3>
+          <p>
+            Automatically merges non-overlapping Markdown edits, shows inline or
+            side-by-side diffs for true conflicts, and verifies deletions against a
+            cross-device tombstone log to prevent accidental data loss.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Mobile-Optimized Chunked Transfers</h3>
+          <p>
+            Built with zero Node.js dependencies for strict iOS, iPadOS, and Android
+            compatibility, using chunked uploads/downloads and streaming MD5 hashing
+            to stay within mobile memory limits.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Google Drive Version History</h3>
+          <p>
+            Browse historical revisions of synced notes directly inside Obsidian,
+            compare diffs against your current file, restore earlier versions, or save
+            them as separate copies.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Live Sync Monitor &amp; Multi-Device Setup</h3>
+          <p>
+            Watch real-time progress, transfer speed, and activity logs in a dedicated
+            pane, and configure additional devices quickly with a portable setup link.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="doc-card" aria-labelledby="oauth-heading">
+      <h2 id="oauth-heading" style="margin-top: 0;">How Google Drive Access Works</h2>
+      <p>
+        EasyDrive Sync authenticates directly with Google using OAuth 2.0 Authorization
+        Code flow with PKCE (<code>S256</code>). When you authorize the plugin:
+      </p>
+      <ul>
+        <li>
+          Access and refresh tokens are stored <strong>only locally</strong> on your
+          device inside the plugin&rsquo;s <code>data.json</code> file and are
+          explicitly excluded from syncing to Google Drive.
+        </li>
+        <li>
+          EasyDrive Sync uses the Google Drive API solely to read, create, update,
+          move, trash, and list revisions of files in the vault folder you select or
+          create, plus fetch your basic account email, display name, and storage quota
+          for display in Settings.
+        </li>
+        <li>
+          You can disconnect and revoke access at any time from EasyDrive Sync Settings
+          or from your
+          <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account Permissions</a>
+          page.
+        </li>
+      </ul>
+      <p style="margin-bottom: 0;">
+        For full details on data handling and Google API compliance, please review our
+        <a href="./privacy.html">Privacy Policy</a> and
+        <a href="./terms.html">Terms of Service</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 EasyDrive Sync (<code>obsidian-easydrive-sync</code>)</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:kowsikanth@gmail.com">kowsikanth@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
