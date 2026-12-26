@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-easydrive-sync",
+  "name": "EasyDrive Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Fast, conflict-safe Google Drive sync for Obsidian across macOS, iOS, and Android.",
+  "author": "EasyDrive Sync Contributors",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
